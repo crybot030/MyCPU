@@ -1,0 +1,6 @@
+*.log
+*.jou
+*.str
+*.dir
+xsim.dir/
+.Xil/
